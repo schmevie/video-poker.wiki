@@ -3,7 +3,6 @@
 Video poker game made with React + Redux.
 
 # Actions
-------
 There are three actions:
 
 startGame()
