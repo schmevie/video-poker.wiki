@@ -12,7 +12,7 @@ toggleCardButtonState(cardIndex, buttonState)
 - Takes in ```cardIndex``` to grab the corresponding card, then uses ```buttonState``` to update the button state of the card depending on what was pressed/toggled.
 - 
 goCalculate()
--Basically the end of the game, calculates your score and updates the UI accordingly, also disables/enables some buttons and text.    
+- Basically the end of the game, calculates your score and updates the UI accordingly, also disables/enables some buttons and text.    
 
 ### Components
 ------
